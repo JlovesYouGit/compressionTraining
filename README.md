@@ -41,6 +41,12 @@ A comprehensive cryptographic implementation combining quantum-resistant algorit
    - Massive key expansion
    - Multiple entropy sources
 
+7. **Transformer Gateway (AI Integration)**
+   - Client-side HTTP streaming to Anthropic's Claude models.
+   - Cryptographic compute layer applied over real-time text streams.
+   - Automated RAG metadata extraction from text URLs.
+   - Dynamic auto-fine-tuning structure generation via `HadamardCompressor`.
+
 ### SH345 File Format
 
 The SH345 format combines all components into a single secure file:
